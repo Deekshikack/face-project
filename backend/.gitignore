@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.env
+*.env
+
+# Node
+node_modules/
+
+# Build files
+dist/
+build/
+
+# Uploads / faces / temp data
+backend/faces/
+backend/uploads/
+backend/temp/
+frontend/public/temp/
+
+# VS Code config
+.vscode/
+
+# OS
+Thumbs.db
+.DS_Store

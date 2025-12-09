@@ -1,0 +1,9 @@
+tensorflow==2.11.0
+deepface
+fastapi
+uvicorn
+python-multipart
+mysql-connector-python
+opencv-python-headless
+numpy
+pillow

@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+python-multipart
+mysql-connector-python
+deepface
+opencv-python
+numpy
+pillow
+python-dotenv

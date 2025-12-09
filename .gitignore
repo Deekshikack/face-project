@@ -1,0 +1,31 @@
+# Python venv
+venv/
+
+# Node modules
+frontend/node_modules/
+
+# local environment files
+*.env
+backend/.env
+
+# Deepface models cache
+~/.deepface/
+
+# images
+backend/faces/
+backend/uploads/
+*.jpg
+*.jpeg
+*.png
+
+# system files
+.DS_Store
+
+# compiled python
+__pycache__/
+
+# logs
+*.log
+
+# VS Code
+.vscode/
